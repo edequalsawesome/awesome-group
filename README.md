@@ -42,6 +42,8 @@ php tests/responsive.php
 npm run plugin-zip
 ```
 
+Use `npm run plugin-zip` to create the release archive so the packaging script applies the project’s inclusion rules.
+
 The shared src/stack.css template ships with the plugin. Source tests are excluded from the ZIP. Build output is generated from src/index.js and src/custom-stacking.js.
 
 ## License and support
